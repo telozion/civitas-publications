@@ -49,6 +49,49 @@
       ]
     },
     {
+      "publication_number": "002",
+      "publication_id": "CIVITAS Publication No. 002",
+      "slug": "federated-ai-security-framework",
+      "title": "The Federated AI Security Framework",
+      "subtitle": "Minimum Security Standards for National and International AI Infrastructure",
+      "version": "0.2",
+      "edition_status": "Working Edition v0.2",
+      "release_date": "December 28, 2026",
+      "summary": "Proposed minimum technical security baseline for national AI infrastructure and international federated trust.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "federated-ai-security-framework-v0.2",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/federated-ai-security-framework-v0.2",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM45A6pb",
+          "size_bytes": 322,
+          "sha256": "3943cc9a25b93a8923f50f61ddcdc7675883f8fbc1fc00b7284d593a165ec7ff",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/federated-ai-security-framework-v0.2/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "federated-ai-security-framework-v0.2.zip",
+          "asset_id": "RA_kwDOWkPZnM45A6eQ",
+          "size_bytes": 130859,
+          "sha256": "021ccbbbe05dafcf7e5920f29f36f3ef6ded07659af43f583cc3ec5da765510d",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/federated-ai-security-framework-v0.2/federated-ai-security-framework-v0.2.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "federated-ai-security-framework-v0.2.pdf",
+          "asset_id": "RA_kwDOWkPZnM45A6jc",
+          "size_bytes": 128173,
+          "sha256": "c803bf84f90347cecea330198419e5fbbfdce5239f832b2f606719bfd568f5de",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/federated-ai-security-framework-v0.2/federated-ai-security-framework-v0.2.pdf"
+        }
+      ]
+    },
+    {
       "publication_number": "008",
       "publication_id": "CIVITAS Publication No. 008",
       "slug": "architecture-of-peace",

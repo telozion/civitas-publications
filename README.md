@@ -25,6 +25,7 @@ This public repository is a **distribution-only** release catalog. It hosts:
 | No. | Publication | Edition | Release Date | License | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 001 | [*The Defense of Western Civilization*](publications/001-defense-of-western-civilization/README.md) | `v0.37` | December 28, 2026 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | [Release Article](publications/001-defense-of-western-civilization/README.md) · [Download Release](https://github.com/telozion/civitas-publications/releases/tag/defense-of-western-civilization-v0.37) |
+| 002 | *The Federated AI Security Framework* | `v0.2` | December 28, 2026 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | [Download Release](https://github.com/telozion/civitas-publications/releases/tag/federated-ai-security-framework-v0.2) |
 | 008 | [*The Architecture of Peace*](publications/008-architecture-of-peace/README.md) | `v0.1` | December 28, 2026 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | [Release Article](publications/008-architecture-of-peace/README.md) · [Download Release](https://github.com/telozion/civitas-publications/releases/tag/architecture-of-peace-v0.1) |
 
 ## Licensing & Authorship
