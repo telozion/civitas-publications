@@ -68,57 +68,57 @@
         {
           "role": "checksum_manifest",
           "filename": "SHA256SUMS.txt",
-          "asset_id": "RA_kwDOWkPZnM45THFg",
+          "asset_id": "RA_kwDOWkPZnM45Td9x",
           "size_bytes": 1334,
-          "sha256": "fcda5ec9883858ea7d59a3c8adbd516df9d7a024bb79a2dd866f761cc8e816ca",
+          "sha256": "88cdcb231fb05173213d6392cdca4e5bea1b29f15f712ae1e8a805d5fb211d21",
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/SHA256SUMS.txt"
         },
         {
           "role": "package_zip",
           "filename": "defense-of-western-civilization-v1.0.zip",
-          "asset_id": "RA_kwDOWkPZnM45THE-",
-          "size_bytes": 792402,
-          "sha256": "b3c14c6c1d3b43b19edef934d29a2debc471258444bb0e79bc0c20bc71d88554",
+          "asset_id": "RA_kwDOWkPZnM45Td7S",
+          "size_bytes": 792984,
+          "sha256": "3e10410bb266e0b425f1204c3faddfbc215e1c27d9119ec166ca8d5932937130",
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/defense-of-western-civilization-v1.0.zip"
         },
         {
           "role": "primary_pdf",
           "filename": "the-defense-of-western-civilization-v1.0.pdf",
-          "asset_id": "RA_kwDOWkPZnM45THCw",
-          "size_bytes": 450195,
-          "sha256": "e1901cf60a16ecfd4b3f6f14fc25ed0b59dda80351b11caf9adc24d29b2be08c",
+          "asset_id": "RA_kwDOWkPZnM45Td3F",
+          "size_bytes": 450602,
+          "sha256": "8dba24aade7d38c994402a8aaf475e856f4fb48779ca59a877d0259f78b6feac",
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/the-defense-of-western-civilization-v1.0.pdf"
         },
         {
           "role": "supporting_pdf",
           "filename": "constitutional-preservation-accountability-framework-v1.0.pdf",
-          "asset_id": "RA_kwDOWkPZnM45THDW",
-          "size_bytes": 89558,
-          "sha256": "8c3abce9740abb175f36f31d0478201ec05fce0a827e5f86e4796476ea39e88b",
+          "asset_id": "RA_kwDOWkPZnM45Td42",
+          "size_bytes": 89608,
+          "sha256": "b8d412441f22c70a95e4e8dae30055c299623a006a9d0ae23b30b010c774d515",
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/constitutional-preservation-accountability-framework-v1.0.pdf"
         },
         {
           "role": "supporting_pdf",
           "filename": "constitutional-preservation-executive-action-framework-v1.0.pdf",
-          "asset_id": "RA_kwDOWkPZnM45THD2",
-          "size_bytes": 117441,
-          "sha256": "934d74f364d421d7804def8dedafcf713e35a75f90d2cf85d6d7752467d7553f",
+          "asset_id": "RA_kwDOWkPZnM45Td5v",
+          "size_bytes": 117574,
+          "sha256": "fce5ba5292d7c9fe3d918f4072973fde58270cf1b55b35a17d08bfa56bb0878a",
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/constitutional-preservation-executive-action-framework-v1.0.pdf"
         },
         {
           "role": "supporting_pdf",
           "filename": "constitutional-preservation-policy-brief-v1.0.pdf",
-          "asset_id": "RA_kwDOWkPZnM45THEc",
-          "size_bytes": 72962,
-          "sha256": "ac1085b9506053ce47690a7341de86788e852f5433e5f7ad0258f87d713d4e03",
+          "asset_id": "RA_kwDOWkPZnM45Td6f",
+          "size_bytes": 72965,
+          "sha256": "70e29afbf93f70f9430a1f32274a7d3fd3265e15df9156d7626530523c188a8f",
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/constitutional-preservation-policy-brief-v1.0.pdf"
         },
         {
           "role": "supporting_pdf",
           "filename": "the-defense-of-western-civilization-formal-outline-v1.0.pdf",
-          "asset_id": "RA_kwDOWkPZnM45THGD",
-          "size_bytes": 86186,
-          "sha256": "425f26780b0b3b303db179b4a33bf7f271c309eb78b51e743badb0f2208b5705",
+          "asset_id": "RA_kwDOWkPZnM45Td-X",
+          "size_bytes": 86190,
+          "sha256": "9a56c9659bc074bc33004d7853d344893a5f14c1aa41c0801a16dd0fc9d81783",
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/the-defense-of-western-civilization-formal-outline-v1.0.pdf"
         }
       ]
