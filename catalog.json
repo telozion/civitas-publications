@@ -92,6 +92,49 @@
       ]
     },
     {
+      "publication_number": "003",
+      "publication_id": "CIVITAS Publication No. 003",
+      "slug": "creation-cube-thesis",
+      "title": "The Creation Cube",
+      "subtitle": "The Divine Architecture of Being and Redemption",
+      "version": "0.2",
+      "edition_status": "Working Edition v0.2",
+      "release_date": "December 28, 2026",
+      "summary": "Conceptual theological-metaphysical thesis articulating a proposed architecture of being and redemption using scriptural and mathematical reasoning.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "creation-cube-thesis-v0.2",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/creation-cube-thesis-v0.2",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM45BFDr",
+          "size_bytes": 289,
+          "sha256": "e47aa5ccd01dea50cb694969d6246a8d9fe56bb5f82ee7bd444c732c8ec54676",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/creation-cube-thesis-v0.2/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "creation-cube-thesis-v0.2.zip",
+          "asset_id": "RA_kwDOWkPZnM45BEeF",
+          "size_bytes": 7581546,
+          "sha256": "f53e92e61dc6bf27fd9119261987c19a12c7a8c9ee8dac55cdb97b5ff9d5f374",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/creation-cube-thesis-v0.2/creation-cube-thesis-v0.2.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "creation-cube-thesis-v0.2.pdf",
+          "asset_id": "RA_kwDOWkPZnM45BEpm",
+          "size_bytes": 7756138,
+          "sha256": "29c788fd9bd60d9579d19f93f6f86b7afed3366c9958e0072eeb0bf0ef6eb10b",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/creation-cube-thesis-v0.2/creation-cube-thesis-v0.2.pdf"
+        }
+      ]
+    },
+    {
       "publication_number": "008",
       "publication_id": "CIVITAS Publication No. 008",
       "slug": "architecture-of-peace",
