@@ -49,7 +49,7 @@ The inquiry comprises five parts, ten chapters, a comparative framework (Appendi
 - [SHA-256 Checksums](https://github.com/telozion/civitas-publications/releases/download/architecture-of-peace-v0.1/SHA256SUMS.txt)
 - [Versioned GitHub release](https://github.com/telozion/civitas-publications/releases/tag/architecture-of-peace-v0.1)
 
-*The complete publication package includes the manuscript in PDF and editable DOCX formats, together with the applicable publication and licensing records.*
+*The complete publication package includes the manuscript in digitally signed PDF format, together with the applicable publication and licensing records.*
 <!-- CIVITAS:PUBLIC_DOWNLOADS:END -->
 
 ---

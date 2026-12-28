@@ -22,7 +22,9 @@ This public repository is a **distribution-only** release catalog. It hosts:
 
 ## Publication Catalog
 
-No public editions have been published to this repository yet. Versioned entries will be added automatically upon authorized publication release and anonymous integrity verification.
+| No. | Publication | Edition | Release Date | License | Links |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 008 | [*The Architecture of Peace*](publications/008-architecture-of-peace/README.md) | `v0.1` | December 28, 2026 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | [Release Article](publications/008-architecture-of-peace/README.md) · [Download Release](https://github.com/telozion/civitas-publications/releases/tag/architecture-of-peace-v0.1) |
 
 ## Licensing & Authorship
 
