@@ -1,0 +1,11 @@
+# Distribution metadata repository — never commit binaries, private records, or local artifacts
+*.pdf
+*.docx
+*.zip
+*.png
+*.jpg
+*.jpeg
+.DS_Store
+Thumbs.db
+.env
+*.local

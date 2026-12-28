@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "repository": "telozion/civitas-publications",
+  "publisher": "CIVITAS — A Telozion Initiative",
+  "author": "JDMCCALI",
+  "default_content_license": "CC BY-NC-SA 4.0",
+  "publications": []
+}

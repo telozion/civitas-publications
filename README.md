@@ -1,0 +1,29 @@
+# CIVITAS Publications
+
+Official versioned publication releases and verified reader downloads from **CIVITAS**, an independent multidisciplinary research, editorial, and publishing initiative established by **JDMCCALI** under **Telozion** (*A Telozion Initiative*).
+
+## Purpose of This Repository
+
+This public repository is a **distribution-only** release catalog. It hosts:
+
+- Versioned GitHub Releases (`<slug>-v<version>`) containing approved reader deliverables (typically the complete reader ZIP package, standalone primary PDF, and authoritative `SHA256SUMS.txt`).
+- A machine-readable public release index ([`catalog.json`](catalog.json)).
+- Per-release licensing disclosures ([`LICENSE.md`](LICENSE.md)).
+
+> **Note on GitHub Source Archives:** GitHub automatically attaches "Source code (zip)" and "Source code (tar.gz)" links to every release. Those archives contain only this metadata repository—not the CIVITAS publication deliverables. Always download the named CIVITAS release assets attached to each release.
+
+## How to Download & Verify Integrity
+
+1. Open the desired versioned release under **Releases** (or follow the canonical versioned release link from [`catalog.json`](catalog.json)).
+2. Download the approved publication deliverables and `SHA256SUMS.txt`.
+3. Verify the SHA-256 cryptographic digest locally before reading or redistributing:
+   - **Windows (PowerShell):** `Get-FileHash <filename> -Algorithm SHA256`
+   - **Linux / macOS:** `sha256sum -c SHA256SUMS.txt` (or `shasum -a 256 -c SHA256SUMS.txt`)
+
+## Publication Catalog
+
+No public editions have been published to this repository yet. Versioned entries will be added automatically upon authorized publication release and anonymous integrity verification.
+
+## Licensing & Authorship
+
+All CIVITAS publications are authored by **JDMCCALI** and published by **CIVITAS — A Telozion Initiative**. Each release specifies its exact approved content license (institutional default: **CC BY-NC-SA 4.0**; explicit historical exceptions such as Publication No. 002 under **CC BY 4.0** are preserved per release). See [`LICENSE.md`](LICENSE.md) for details.
