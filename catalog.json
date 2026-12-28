@@ -221,6 +221,49 @@
       ]
     },
     {
+      "publication_number": "006",
+      "publication_id": "CIVITAS Publication No. 006",
+      "slug": "stewardship-of-consciousness",
+      "title": "The Stewardship of Consciousness",
+      "subtitle": "Free Agency, Divine Purpose, and Human Accountability",
+      "version": "0.2",
+      "edition_status": "Working Edition v0.2",
+      "release_date": "December 28, 2026",
+      "summary": "A philosophical and theological inquiry grounded in the Judeo-Christian Scriptures examining consciousness, conscience, free agency, the office of the Holy Spirit, freedom of conscience, and the universal moral accountability of humanity before God.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "stewardship-of-consciousness-v0.2",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/stewardship-of-consciousness-v0.2",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM45BjcI",
+          "size_bytes": 313,
+          "sha256": "041ad0d5680ea7fd436c52a73e9666b1405c5da82b8954987aab802b46ae583e",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/stewardship-of-consciousness-v0.2/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "stewardship-of-consciousness-v0.2.zip",
+          "asset_id": "RA_kwDOWkPZnM45BjSi",
+          "size_bytes": 125864,
+          "sha256": "fbff6a0cef3e771ec00f987553ff1549397c74fa3f457db79609aca9db3f618f",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/stewardship-of-consciousness-v0.2/stewardship-of-consciousness-v0.2.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "stewardship-of-consciousness-v0.2.pdf",
+          "asset_id": "RA_kwDOWkPZnM45BjXO",
+          "size_bytes": 121573,
+          "sha256": "16c38227847077956b043766984261ae2d7434d5edddb93d1db4c00b46c9d9df",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/stewardship-of-consciousness-v0.2/stewardship-of-consciousness-v0.2.pdf"
+        }
+      ]
+    },
+    {
       "publication_number": "008",
       "publication_id": "CIVITAS Publication No. 008",
       "slug": "architecture-of-peace",
