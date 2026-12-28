@@ -120,14 +120,18 @@ CIVITAS Publication No. 001 consists of five complementary documents:
 The publication is presented as a foundational working edition, open to criticism, independent examination and continued development. Independent specialist legal and Arabic-language scholarly review remains outstanding. Its policy frameworks are proposals rather than official governmental directives.
 
 <!-- CIVITAS:PUBLIC_DOWNLOADS:BEGIN -->
-### Verified Public Downloads
+### Public downloads
 
-- **Complete Reader Package (ZIP — includes digitally signed PDF, legal notices, and manifest):** [Download `defense-of-western-civilization-v0.37.zip`](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v0.37/defense-of-western-civilization-v0.37.zip)
-- **Standalone PDF Manuscript:** [Download `the-defense-of-western-civilization-v0.37.pdf`](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v0.37/the-defense-of-western-civilization-v0.37.pdf)
-- **Authoritative SHA-256 Checksums:** [View `SHA256SUMS.txt`](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v0.37/SHA256SUMS.txt)
-- [Versioned GitHub release](https://github.com/telozion/civitas-publications/releases/tag/defense-of-western-civilization-v0.37)
+- **[Complete Publication Package (ZIP)](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/defense-of-western-civilization-v1.0.zip)**
+- [Standalone Primary Manuscript (PDF)](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/the-defense-of-western-civilization-v1.0.pdf)
+- [The Defense of Western Civilization — Formal Outline (PDF)](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/the-defense-of-western-civilization-formal-outline-v1.0.pdf)
+- [Constitutional Preservation Policy Brief (PDF)](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/constitutional-preservation-policy-brief-v1.0.pdf)
+- [Constitutional Preservation Executive Action Framework (PDF)](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/constitutional-preservation-executive-action-framework-v1.0.pdf)
+- [Constitutional Preservation Accountability Framework (PDF)](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/constitutional-preservation-accountability-framework-v1.0.pdf)
+- [SHA-256 Checksums](https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v1.0/SHA256SUMS.txt)
+- [Versioned GitHub release](https://github.com/telozion/civitas-publications/releases/tag/defense-of-western-civilization-v1.0)
 
-*PDF editions are digitally signed by CIVITAS. Verify downloaded files against `SHA256SUMS.txt`.*
+*The complete publication package includes all 5 publication documents in digitally signed PDF format, together with the applicable publication and licensing records.*
 <!-- CIVITAS:PUBLIC_DOWNLOADS:END -->
 
 ## Contribute to CIVITAS
@@ -139,7 +143,7 @@ Readers interested in contributing to the continued development of this work may
 **The Defense of Western Civilization**  
 JDMCCALI  
 CIVITAS Publication No. 001 | Civilization and Governance  
-Working Edition v0.37  
+Official Edition v1.0  
 A Telozion Initiative
 
 *CIVITAS is an independent, multidisciplinary research, editorial and publishing initiative dedicated to disciplined inquiry and transparent publication.*
