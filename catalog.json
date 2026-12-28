@@ -6,6 +6,49 @@
   "default_content_license": "CC BY-NC-SA 4.0",
   "publications": [
     {
+      "publication_number": "001",
+      "publication_id": "CIVITAS Publication No. 001",
+      "slug": "defense-of-western-civilization",
+      "title": "The Defense of Western Civilization",
+      "subtitle": "Christian Jihad: A Nonviolent Refutation of the Muslim Brotherhood's 1991 Strategic Memorandum",
+      "version": "0.37",
+      "edition_status": "Working Edition v0.37",
+      "release_date": "December 28, 2026",
+      "summary": "Inaugural Civitas publication defending Western civilization, its Judeo-Christian and Greco-Roman inheritance, constitutional liberty, national sovereignty, freedom of conscience, and universal human dignity, accompanied by four supporting frameworks.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "defense-of-western-civilization-v0.37",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/defense-of-western-civilization-v0.37",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM45Amks",
+          "size_bytes": 1345,
+          "sha256": "63d61f48e48f1bcadcc5553c8eeadca7603931063aef07f197e672de5be99c65",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v0.37/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "defense-of-western-civilization-v0.37.zip",
+          "asset_id": "RA_kwDOWkPZnM45AmYU",
+          "size_bytes": 888973,
+          "sha256": "bacdf1424f3ce5db2ec5e419480fa97463c6371233cc587ab704fdbab2fd6ebd",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v0.37/defense-of-western-civilization-v0.37.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "the-defense-of-western-civilization-v0.37.pdf",
+          "asset_id": "RA_kwDOWkPZnM45Amew",
+          "size_bytes": 519916,
+          "sha256": "0f927e03e113bc190c5633c07f470784f6008f2a098246ad97de0a258929ca8f",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/defense-of-western-civilization-v0.37/the-defense-of-western-civilization-v0.37.pdf"
+        }
+      ]
+    },
+    {
       "publication_number": "008",
       "publication_id": "CIVITAS Publication No. 008",
       "slug": "architecture-of-peace",
