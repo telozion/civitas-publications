@@ -264,6 +264,49 @@
       ]
     },
     {
+      "publication_number": "007",
+      "publication_id": "CIVITAS Publication No. 007",
+      "slug": "foundations-of-justice",
+      "title": "The Foundations of Justice",
+      "subtitle": "Accountability, Redemption, and Societal Trust",
+      "version": "0.2",
+      "edition_status": "Working Edition v0.2",
+      "release_date": "December 28, 2026",
+      "summary": "A philosophical, theological, and jurisprudential inquiry into the relationship between divine justice and earthly authority, comparing governance reliant upon fear with governance worthy of trust, examining constitutional principles, American correctional statistics, victim protection, rehabilitative evidence, seven corrective priorities, and America's international responsibilities.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "foundations-of-justice-v0.2",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/foundations-of-justice-v0.2",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM45BvVa",
+          "size_bytes": 295,
+          "sha256": "71909104eb81b5ceaf9a31f67e551bb8c1edf3453d05335da2ce7a8940072c77",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/foundations-of-justice-v0.2/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "foundations-of-justice-v0.2.zip",
+          "asset_id": "RA_kwDOWkPZnM45BvH0",
+          "size_bytes": 189154,
+          "sha256": "71ffb4fcb2a1a6cf58203ad34a0dc108824bb3d536159c2a0f4d42ad7d6c681f",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/foundations-of-justice-v0.2/foundations-of-justice-v0.2.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "foundations-of-justice-v0.2.pdf",
+          "asset_id": "RA_kwDOWkPZnM45BvO1",
+          "size_bytes": 185627,
+          "sha256": "811400c98ab87c5d6c2241de1b94f923ac27446eeb7800b24f3d727f736d64c0",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/foundations-of-justice-v0.2/foundations-of-justice-v0.2.pdf"
+        }
+      ]
+    },
+    {
       "publication_number": "008",
       "publication_id": "CIVITAS Publication No. 008",
       "slug": "architecture-of-peace",
