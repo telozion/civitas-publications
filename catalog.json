@@ -135,6 +135,49 @@
       ]
     },
     {
+      "publication_number": "004",
+      "publication_id": "CIVITAS Publication No. 004",
+      "slug": "anatomy-of-supremacy",
+      "title": "The Anatomy of Supremacy",
+      "subtitle": "Ideological Absolutism, Racial Supremacy, and the Unending Pursuit of Power",
+      "version": "0.2",
+      "edition_status": "Working Edition v0.2",
+      "release_date": "December 28, 2026",
+      "summary": "A philosophical, theological, historical, and institutional examination of ideological absolutism, racial and religious supremacy, collective grievance, institutional capture, and the unending pursuit of power — advancing the Doctrine of Bounded Authority grounded in the supremacy of Jesus Christ, through whom God the Father exercises and delegates legitimate authority.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "anatomy-of-supremacy-v0.2",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/anatomy-of-supremacy-v0.2",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM45BPGH",
+          "size_bytes": 289,
+          "sha256": "30a1cd52d5c38882271281b88b98c93e0af538af550b6349c7a634683ed9d98c",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/anatomy-of-supremacy-v0.2/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "anatomy-of-supremacy-v0.2.zip",
+          "asset_id": "RA_kwDOWkPZnM45BO1l",
+          "size_bytes": 203854,
+          "sha256": "67be5421ed3adb2ed8225de79118937923204ddf788355d021cf4b101cea7cd3",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/anatomy-of-supremacy-v0.2/anatomy-of-supremacy-v0.2.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "anatomy-of-supremacy-v0.2.pdf",
+          "asset_id": "RA_kwDOWkPZnM45BO_l",
+          "size_bytes": 201262,
+          "sha256": "f63a4101bffa573ad769d3eb95e4810611369ae4e22cb813c1722e2c6c728180",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/anatomy-of-supremacy-v0.2/anatomy-of-supremacy-v0.2.pdf"
+        }
+      ]
+    },
+    {
       "publication_number": "008",
       "publication_id": "CIVITAS Publication No. 008",
       "slug": "architecture-of-peace",
