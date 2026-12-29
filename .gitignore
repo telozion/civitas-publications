@@ -5,6 +5,8 @@
 *.png
 *.jpg
 *.jpeg
+!assets/*.png
+!assets/*.jpg
 .DS_Store
 Thumbs.db
 .env
