@@ -423,6 +423,49 @@
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/architecture-of-peace-v0.1/architecture-of-peace-v0.1.pdf"
         }
       ]
+    },
+    {
+      "publication_number": "009",
+      "publication_id": "CIVITAS Publication No. 009",
+      "slug": "architecture-of-authority",
+      "title": "The Architecture of Authority",
+      "subtitle": "An Inquiry into Leadership, Legitimacy, Accountability, and the Exercise of Power",
+      "version": "0.1",
+      "edition_status": "Working Edition v0.1",
+      "release_date": "January 1, 2027",
+      "summary": "An inquiry into trustworthy authority grounded in the eternal Word of God, prophetic witness, fulfillment in Christ, counterfeit authority and final judgment, with applications to human stewardship, civil institutions and artificial intelligence.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "architecture-of-authority-v0.1",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/architecture-of-authority-v0.1",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM46mF3V",
+          "size_bytes": 304,
+          "sha256": "d5e99172ce9c0a68277053b483285ad879bd99b3c60c404aa4c39611a1ab0dc3",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/architecture-of-authority-v0.1/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "architecture-of-authority-v0.1.zip",
+          "asset_id": "RA_kwDOWkPZnM46mF3C",
+          "size_bytes": 195790,
+          "sha256": "5c6ba580bd2917dedcc58b89244a2a51a46172e842f7ec103408f99270aedbcd",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/architecture-of-authority-v0.1/architecture-of-authority-v0.1.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "architecture-of-authority-v0.1.pdf",
+          "asset_id": "RA_kwDOWkPZnM46mF2W",
+          "size_bytes": 193344,
+          "sha256": "59f67ea8c957dd170b9ca4e7d277a997f80bd9aed87eea8f2160c574ffb7a2d0",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/architecture-of-authority-v0.1/architecture-of-authority-v0.1.pdf"
+        }
+      ]
     }
   ]
 }
