@@ -466,6 +466,49 @@
           "download_url": "https://github.com/telozion/civitas-publications/releases/download/architecture-of-authority-v0.1/architecture-of-authority-v0.1.pdf"
         }
       ]
+    },
+    {
+      "publication_number": "010",
+      "publication_id": "CIVITAS Publication No. 010",
+      "slug": "nature-of-love",
+      "title": "The Nature of Love",
+      "subtitle": "An Inquiry into Sacrifice, Responsibility, and the Purpose of Existence",
+      "version": "0.1",
+      "edition_status": "Working Edition v0.1",
+      "release_date": "January 1, 2027",
+      "summary": "A Christian philosophical and theological inquiry into love as the character of God and the moral purpose of creation, sacrifice, human responsibility, justice, authority, final judgment, and communion with God in the New Creation.",
+      "author": "JDMCCALI",
+      "publisher": "Civitas",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tag": "nature-of-love-v0.1",
+      "release_url": "https://github.com/telozion/civitas-publications/releases/tag/nature-of-love-v0.1",
+      "assets": [
+        {
+          "role": "checksum_manifest",
+          "filename": "SHA256SUMS.txt",
+          "asset_id": "RA_kwDOWkPZnM46oQX7",
+          "size_bytes": 180,
+          "sha256": "0deefc83b627d24ffb1a9b2c701266405b2e469ab28008f35174065ee761e13a",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/nature-of-love-v0.1/SHA256SUMS.txt"
+        },
+        {
+          "role": "package_zip",
+          "filename": "nature-of-love-v0.1.zip",
+          "asset_id": "RA_kwDOWkPZnM46oQXQ",
+          "size_bytes": 172824,
+          "sha256": "2a980db65799334ae664c81ad8676763447b80193675fce14b5852f43be1c323",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/nature-of-love-v0.1/nature-of-love-v0.1.zip"
+        },
+        {
+          "role": "primary_pdf",
+          "filename": "nature-of-love-v0.1.pdf",
+          "asset_id": "RA_kwDOWkPZnM46oQWr",
+          "size_bytes": 177113,
+          "sha256": "3bacffa3161552cc2a5665b1556d9f8ce41e2b8cb0e7c3a43626047da6dd0796",
+          "download_url": "https://github.com/telozion/civitas-publications/releases/download/nature-of-love-v0.1/nature-of-love-v0.1.pdf"
+        }
+      ]
     }
   ]
 }
